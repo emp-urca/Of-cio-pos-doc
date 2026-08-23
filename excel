@@ -1,4 +1,6 @@
-/* Gera o texto de Inscrição Genérica formatando o valor */
+#namespace=MeuCodigo;
+
+/* Função para gerar o texto da planilha */
 GERAR_INSCRICAO = LAMBDA(valor_f31,
     "Inscrição Genérica:" & CARACT(10) & 
     "ICCDX" & ESQUERDA(TEXTO(valor_f31; "000000"); 2) & DIREITA(valor_f31; 2) & CARACT(10) & 
